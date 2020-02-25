@@ -1,5 +1,5 @@
-The Ultimate Guide to Game Development with Unity <br/>
-[Udemy 自学视频] C# Unity  一步一步如何开发星空射击游戏
+**[The Ultimate Guide to Game Development with Unity](https://cutt.ly/Sr3d5ct)** <br/>
+**[[Udemy 自学视频] C# Unity  一步一步如何开发星空射击游戏](https://cutt.ly/Sr3d5ct)**
 
 
 ***
@@ -7,6 +7,9 @@ The Ultimate Guide to Game Development with Unity <br/>
 Created in partnership with Unity Technologies: learn C# by developing 2D & 3D games with this comprehensive guide
 
 通过C# Unity 来自己学会 开发2D和3D游戏，  拿星空射击为例来学习下具体开发的步骤
+
+[<img src="https://res.cloudinary.com/dfzem0ogd/image/upload/v1582650079/03-games/004_pygbs2.jpg">](https://cutt.ly/Sr3d5ct)
+
 
 <br/><br/>
 
