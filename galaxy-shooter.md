@@ -1,5 +1,5 @@
 **[The Ultimate Guide to Game Development with Unity](https://cutt.ly/Sr3d5ct)** <br/>
-**[[Udemy 自学视频] C# Unity  一步一步如何开发星空射击游戏](https://cutt.ly/Sr3d5ct)**
+**[[如何开发星空射击游戏] Udemy 自学视频 -- C# Unity 一步一步如何开发星空射击游戏](https://cutt.ly/Sr3d5ct)**
 
 
 ***
